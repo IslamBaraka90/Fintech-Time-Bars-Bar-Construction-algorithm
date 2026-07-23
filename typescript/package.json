@@ -1,0 +1,55 @@
+{
+  "name": "fintech-time-bars",
+  "version": "0.1.0",
+  "description": "Time Bars for market-data engineering — aggregate a trade tape into session-anchored, left-closed OHLCV bars. Canonical cross-language reference implementation.",
+  "keywords": [
+    "fintech",
+    "time-bars",
+    "bar-construction",
+    "ohlcv",
+    "market-data",
+    "market-data-engineering",
+    "tick-data",
+    "aggregation",
+    "trading",
+    "finance",
+    "quant",
+    "algorithm"
+  ],
+  "homepage": "https://thefintechbuilder.com/market-data-engineering/bar-construction/time-bars/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IslamBaraka90/Fintech-Time-Bars-Bar-Construction-algorithm.git"
+  },
+  "license": "MIT",
+  "author": "The Fintech Builder <islam.baraka.90@gmail.com>",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --experimental-strip-types --test \"test/*.test.ts\"",
+    "example": "node --experimental-strip-types examples/quickstart.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  },
+  "optionalDependencies": {
+    "yahoo-finance2": "^2.11.3"
+  }
+}
